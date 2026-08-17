@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T07:35:00Z",
+  "_captured_run_id": "r_0d00006d1f394929aee952fd7061c37d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset temp1 has 9 observations and 3 variables.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 9 observations printed, 6 variables",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

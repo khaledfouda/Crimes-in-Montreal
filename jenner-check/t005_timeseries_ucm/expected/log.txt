@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA outsor
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote outsor (24 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Fatal_Crime.
+NOTE: Option TITLE2 changed to Time Series Fitting Analysis.
+NOTE: Option TITLE3 changed to ARIMA(2,0,2)(0,0,0)[12].
+NOTE: PROC UCM data=outsor
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: PROC UCM: Python renderer (ucm_renderer.py) executed the model via statsmodels.
+NOTE: OUTFOR dataset ucm_fatal_crimes created with 25 observations.
+NOTE: ODS plot written: ucm_components.spec.json
+NOTE: ODS plot written: ucm_forecast.spec.json
+NOTE: ODS plot written: ucm_diagnostics.spec.json
+NOTE: Processed 24 rows.
+NOTE: PROC PRINT data=ucm_fatal_crimes
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables

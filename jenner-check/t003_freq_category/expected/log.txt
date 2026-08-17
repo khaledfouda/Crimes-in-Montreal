@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA crime_data
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 19 rows from DATALINES.
+NOTE: Wrote crime_data (19 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA crime_data
+
+
+NOTE: Read 19 rows from crime_data.
+NOTE: Wrote crime_data (19 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset temp1 has 9 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=temp1
+
+NOTE: Read 9 rows from temp1.
+NOTE: Wrote temp1 (9 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA temp1
+
+
+NOTE: Read 9 rows from temp1.
+NOTE: Wrote temp1 (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=temp1
+
+NOTE: PROC PRINT completed: 9 observations printed, 6 variables
+NOTE: PROC SGPLOT data=temp1
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

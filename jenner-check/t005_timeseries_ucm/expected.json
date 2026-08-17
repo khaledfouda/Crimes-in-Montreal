@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T07:50:00Z",
+  "_captured_run_id": "r_3ec33ebc3565412fac377ab8bd1f888e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC UCM data=outsor",
+    "NOTE: OUTFOR dataset ucm_fatal_crimes created with 25 observations.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

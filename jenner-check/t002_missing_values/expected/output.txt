@@ -1,0 +1,8 @@
+                         Montreal Crime Study - Exploratory Analysis - Missing Values Analysis
+
+
+       Variable  Count  Percent
+---------------  -----  -------
+location             8    40.0%
+district             0     0.0%
+Police_Division      0     0.0%

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T08:05:00Z",
+  "_captured_run_id": "r_b3cd58dd79544744a1058e2815c86f58",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: Wrote DataLib.Crime_Data (20 rows, 10 columns).",
+    "NOTE: PROC SURVEYSELECT completed.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 11 variables",
+    "NOTE: PROC CONTENTS completed: 10 observations, 11 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

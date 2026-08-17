@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_monthplot_macros",
+  "source_file": "src_sas/monthplot_MACROS.sas",
+  "source_blob_sha": "02248d0b687e454e11c87dcf2d4c8f5e125feb17",
+  "source_commit": "edca71e846adf0c201cfd1120de17c5c486a594a",
+  "notes": "Calls the repo's subseries_template and subseries_plot macros (PROC TEMPLATE statgraph + PROC SGRENDER, based on the cycle-plot technique from the SGF2019 paper cited in the file header). These two of the file's five macros are self-contained; the other three (all_subseries_plots, symbol_images, cycle_plot_template) compose images these two produce into the repo's full monthplot and were left out of this bundle as a caller-writing exercise beyond a single compatibility check. No caller existed in the repo for any of these macros (they're invoked internally by monthplot.sas/monthplot_MACROS.sas's own composite macro), so this bundle supplies a small inline monthly Auto_theft count series in place of DataLib.crime_data run through proc timeseries."
+}

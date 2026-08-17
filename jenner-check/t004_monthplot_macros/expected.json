@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T07:45:00Z",
+  "_captured_run_id": "r_43f5ccb408604d99aeb8bddb2fb071ee",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: STATGRAPH template 'subseries' has been stored.",
+    "NOTE: PROC SGRENDER data=ts_auto_theft template=subseries",
+    "NOTE: PROC SGRENDER output written to: ./ods_output/January.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

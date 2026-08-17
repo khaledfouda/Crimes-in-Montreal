@@ -1,0 +1,45 @@
+                                    A random sample of 10 observations from the data
+                                Sample bundle: 20 rows shipped inline with this bundle.
+
+
+A different sample is generated every time you run the code.
+                                    A random sample of 10 observations from the data
+                                Sample bundle: 20 rows shipped inline with this bundle.
+
+
+       CATEGORY                              ARRONDIS                         DIVISION    QUART        DATE  PDQ       LONGITUDE       LATITUDE  MONTH  YEAR  SamplingWeight
+---------------  ------------------------------------  -------------------------------  -------  ----------  ---  --------------  -------------  -----  ----  --------------
+Auto theft       Villeray-Saint-Michel-Parc-Extension  Saint-Michel                     Day      30/04/2018   30  -73.6267780469   45.567779813  Apr    2018               2
+Mischief         Ville-Marie                           Centre-ville (Ville-Marie Est)   Day      21/07/2017   21               .              .  Jul    2017               2
+Armed Robbery    Ville-Marie                           Centre-ville (Ville-Marie Est)   Day      30/07/2017   21               .              .  Jul    2017               2
+Auto Burglary    Montreal-Nord                         Montreal-Nord                    Day      01/08/2017   39  -73.6351174956  45.6028733349  Aug    2017               2
+Auto theft       Dorval                                Dorval                           Day      01/08/2017    5  -73.7408658383  45.4437936711  Aug    2017               2
+Break and Enter  Villeray-Saint-Michel-Parc-Extension  Saint-Michel                     Day      10/01/2018   30  -73.6297720095  45.5690872825  Jan    2018               2
+Mischief         Villeray-Saint-Michel-Parc-Extension  Saint-Michel                     Day      15/08/2018   30  -73.6297720095  45.5690872825  Aug    2018               2
+Auto Burglary    Villeray-Saint-Michel-Parc-Extension  Villeray                         Evening  02/08/2017   31               .              .  Aug    2017               2
+Break and Enter  Ville-Marie                           Centre-Sud                       Day      03/08/2017   22  -73.5550997957  45.5218477274  Aug    2017               2
+Break and Enter  Mercier-Hochelaga-Maisonneuve         Mercier - Hochelaga-Maisonneuve  Day      04/08/2017   48  -73.5332463779  45.5959485882  Aug    2017               2
+
+
+A different sample is generated every time you run the code.
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format     Label
+---  --------------  ----  -----  ---------  -----
+  1  ARRONDIS        Char     36             
+  2  CATEGORY        Char     15             
+  3  DATE             Num      8  DDMMYY10.  
+  4  DIVISION        Char     31             
+  5  LATITUDE         Num      8             
+  6  LONGITUDE        Num      8             
+  7  MONTH           Char      8             
+  8  PDQ              Num      8             
+  9  QUART           Char      8             
+ 10  SamplingWeight   Num      8             
+ 11  YEAR             Num      8             
+
+-------------------------------------------------------------------------------

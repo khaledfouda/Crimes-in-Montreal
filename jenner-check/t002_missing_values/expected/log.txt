@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA crime_data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote crime_data (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA missing_table
+
+
+NOTE: Read 20 rows from crime_data.
+NOTE: Wrote missing_table (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=missing_table
+
+NOTE: Created 3 rows.
+NOTE: Output written to /tmp/work/r_b0fc72ef47854019a2f810adea5aeddc/work/27ac1d13-87bd-442b-bcec-6702d718c4d9/missing_table.avro.
+NOTE: DATA missing_table
+
+
+NOTE: Read 3 rows from missing_table.
+NOTE: Wrote missing_table (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Montreal Crime Study - Exploratory Analysis - Missing Values Analysis.
+NOTE: PROC PRINT data=missing_table
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_freq_category",
+  "source_file": "src_sas/Exploratory_Analysis.sas",
+  "source_blob_sha": "14775b17995cf0c8f2482131ea9811cef6f094f8",
+  "source_commit": "90245114a8c2e141da240761f194f18dcf155b35",
+  "notes": "Section 'plot 3 - Evolution of crimes over time by category': PROC FREQ (year*category crosstab), PROC SORT, a LAG()/FIRST.-based year-over-year percent-change DATA step, and PROC SGPLOT (grouped series + scatter). Original reads DataLib.crime_data built by Read_data.sas from a hardcoded Windows path; redirected to an inline DATALINES sample spanning 2018-2020 across 3 of the repo's actual crime categories (Auto_theft, Mischief, Fatal_Crime). One substitution beyond data: original used 'where year not eq 2021' (mnemonic NOT + EQ) which Jenner's parser currently rejects (see jenner-check run log/set/ regression test); rewritten to 'where year ne 2021', functionally identical, to keep this bundle passing. Everything else (the change-detection logic, SGPLOT statement) is unmodified."
+}
