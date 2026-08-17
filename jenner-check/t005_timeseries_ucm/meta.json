@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_timeseries_ucm",
+  "source_file": "src_sas/timeseries_model.sas",
+  "source_blob_sha": "6d375205737852e9ad2a4eeb8bb54218d7239d29",
+  "source_commit": "1e479b85ec6bde4a3b2018bb9ac7edf061a58aed",
+  "notes": "Calls the repo's %time_series_report macro with the exact ARIMA(2,0,2)(0,0,0)[12] order the author fit for the Fatal Crime category (PROC UCM: level + seasonal + irregular ARMA components, PROC UCM's FORECAST/ESTIMATE output). Original reads outsor, built earlier in the same file from DataLib.crime_data via PROC SORT/FREQ/TIMESERIES; redirected to an inline 24-month Fatal_Crime count series covering 2015-2016. Dropped the ODS PRINTER / PNG-export options (ods printer file=&filename ...), which target a hardcoded &print_dir, in favor of a plain ODS SELECT of ParameterEstimates/FitSummary; the macro body and its estimate/forecast statements are otherwise unmodified."
+}

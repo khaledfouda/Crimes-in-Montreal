@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_read_data",
+  "source_file": "src_sas/Read_data.sas",
+  "source_blob_sha": "ca9aa1502fb6b9aef3b3aa62e267955baf937ec5",
+  "source_commit": "edca71e846adf0c201cfd1120de17c5c486a594a",
+  "notes": "Reads the raw Police_Interventions CSV into DataLib.Crime_Data, then PROC SURVEYSELECT + PROC PRINT a random 10-row sample and PROC CONTENTS on it. Original hardcoded a Windows path (D:\\CODE\\...) and a permanent SAS library and INFILE-read an external CSV; redirected the libname to WORK and inlined 20 rows of the repo's actual cleaned CSV (data/output/Police_Interventions_cleaned.csv, with mangled accented characters cleaned up) as DATALINES in place of the INFILE read, since the shipped run_jenner.sh runner only uploads script/autoexec source text and cannot deliver a sibling data file. DATA step logic, informats, and labels unchanged."
+}

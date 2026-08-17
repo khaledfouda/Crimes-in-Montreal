@@ -1,0 +1,88 @@
+                                                      Fatal_Crime
+                                              Time Series Fitting Analysis
+                                                ARIMA(2,0,2)(0,0,0)[12]
+
+
+                 The UCM Procedure
+
+  Dependent Variable: count
+  Label: count
+  Time ID Variable: date
+  Interval: month
+  Number of Observations: 24
+
+          Final Estimates of the Free Parameters
+
+                                          Approx        Approx
+Component    Parameter          Estimate  Std Error  t Value  Pr > |t|
+Irregular    Error Variance      0.00000    0.00000        .         .
+Level        Error Variance      0.13986    0.12197        .         .
+Season       Error Variance      0.00000    0.00000        .         .
+Autoreg      Error Variance      0.00000    0.00000        .         .
+Irregular    AR_1               -0.25345    0.00000  -593435257554.44    0.0000
+Irregular    AR_2                0.02574    0.00000  35886661349.22    0.0000
+
+          Likelihood Based Fit Statistics
+
+Statistic                          Value
+Full Log Likelihood                -8.29496
+AIC (smaller is better)            28.58993
+BIC (smaller is better)            35.65825
+
+  Component Variances:
+  Component          Estimate      Std Error
+  -----------        ----------    ----------
+  sigma2.irregular       0.0000        0.0000
+  sigma2.level           0.1399        0.1220
+  sigma2.freq_seasonal_12(6)     0.0000        0.0000
+  sigma2.ar              0.0000        0.0000
+
+  Level Component:
+    Variance: 0.0000
+
+  Irregular Component:
+
+  Season Component:
+    Length: 12 (length=12 season)
+
+  Fit Statistics:
+    AIC: 28.5899
+    BIC: 35.6582
+    Log Likelihood: -8.2950
+
+  Irregular Component ARMA Specification:
+    AR Order (P): 2
+    AR1 (Autoregressive term 1)
+    AR2 (Autoregressive term 2)
+    MA Order (Q): 2
+    MA1 (Moving Average term 1)
+    MA2 (Moving Average term 2)
+    Seasonal AR Order (SP): 0
+    Seasonal MA Order (SQ): 0
+    Seasonal Period (S): 12
+
+  Parameter Estimates:
+  Parameter                Estimate      Std Error     t Value       Pr > |t|
+  ---------                ----------    ----------    ----------    ----------
+  ar.L1                       -0.2535        0.0000    -593435257554.44        0.0000
+  ar.L2                        0.0257        0.0000    35886661349.22        0.0000
+
+  Forecasts:
+  Obs    Forecast      StdErr       Lower        Upper
+  ---    --------      ------       -----        -----
+  1          1.9231      0.5081      0.9272      2.9190
+
+                                                      Fatal_Crime
+                                              Time Series Fitting Analysis
+                                                ARIMA(2,0,2)(0,0,0)[12]
+
+
+ DATE  COUNT  FORECAST  LCL  UCL  STD_ERROR
+-----  -----  --------  ---  ---  ---------
+20089      1         1    .    .          .
+20120      2         2    .    .          .
+20148      0         0    .    .          .
+20179      1         1    .    .          .
+20209      3         3    .    .          .
+
+... 20 more observations (showing 5 of 25)

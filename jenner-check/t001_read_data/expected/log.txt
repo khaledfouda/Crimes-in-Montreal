@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library DATALIB assigned path=/tmp/work/r_b3cd58dd79544744a1058e2815c86f58/work/d51d0751-fcd7-4160-8c26-d484004796e0.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: DATA DataLib.Crime_Data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote DataLib.Crime_Data (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to A random sample of 10 observations from the data.
+NOTE: Option TITLE2 changed to Sample bundle: 20 rows shipped inline with this bundle..
+NOTE: Option FOOTNOTE changed to A different sample is generated every time you run the code..
+NOTE: PROC SURVEYSELECT data=DataLib.crime_data
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC PRINT data=work.sample_print
+
+NOTE: PROC PRINT completed: 10 observations printed, 11 variables
+NOTE: PROC CONTENTS data=work.sample_print
+
+NOTE: PROC CONTENTS completed: 10 observations, 11 variables

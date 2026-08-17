@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_missing_values",
+  "source_file": "src_sas/Exploratory_Analysis.sas",
+  "source_blob_sha": "14775b17995cf0c8f2482131ea9811cef6f094f8",
+  "source_commit": "90245114a8c2e141da240761f194f18dcf155b35",
+  "notes": "Section '1. Missing Values Analysis': a RETAIN/missing()-counting DATA step over the three columns with real missing values in the repo's raw feed (LONGITUDE/ARRONDIS/DIVISION), then PROC TRANSPOSE (ID TYPE NAME=Variable) into a Count/Percent table, then PROC PRINT. Original hardcoded a Windows-path permanent library; redirected to an inline 20-row DATALINES sample (built from the repo's own data/output/Police_Interventions_cleaned.csv rows, several chosen because they carry the repo's real missing-value convention: ARRONDIS='NA' or LONGITUDE/LATITUDE missing). One substitution beyond data: the original reassigns the numeric RETAIN counters to PUT()-formatted percent strings in place, a numeric->character type conflict that fails to compile under real SAS 9.4 (confirmed via sas-expert dispatch during this run; see the accompanying set/ regression test 463311). Rewritten to keep the counters numeric throughout and apply PERCENT7.1 as a display format instead -- same author intent (count then percent view via PROC TRANSPOSE), valid SAS."
+}
